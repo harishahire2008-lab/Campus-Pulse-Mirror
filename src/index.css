@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #dae0e6;
+    color: #1a1a1b;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', sans-serif;
+  }
+}
+
+/* Smooth Midnight Dark Theme */
+html.dark body {
+  background-color: #0b0e14;
+  color: #e2e8f0;
+}
+
+html.dark .bg-white {
+  background-color: #151a23 !important;
+  color: #e2e8f0;
+}
+
+html.dark .bg-\[\#DAE0E6\] {
+  background-color: #0b0e14 !important;
+}
+
+html.dark .bg-\[\#F6F7F8\],
+html.dark .bg-\[\#F8F9FA\],
+html.dark .bg-\[\#FAFBFD\],
+html.dark .bg-\[\#F8FAFC\] {
+  background-color: #1c222d !important;
+}
+
+html.dark .border-\[\#EDEFF1\],
+html.dark .border-\[\#E2E8F0\],
+html.dark .border-gray-200,
+html.dark .border-gray-300 {
+  border-color: #293242 !important;
+}
+
+html.dark .text-\[\#1A1A1B\],
+html.dark .text-gray-800,
+html.dark .text-gray-700 {
+  color: #e2e8f0 !important;
+}
+
+html.dark .text-gray-600,
+html.dark .text-gray-500 {
+  color: #94a3b8 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #0f141c !important;
+  color: #f1f5f9 !important;
+  border-color: #334155 !important;
+}
+
+html.dark .bg-gray-100,
+html.dark .bg-gray-200 {
+  background-color: #232b38 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Dark mode pastel surface & text contrast overrides */
+html.dark .bg-blue-50,
+html.dark .bg-blue-50\/40,
+html.dark .bg-blue-50\/50,
+html.dark .bg-\[\#F0F7FF\],
+html.dark .bg-\[\#F8FAFF\],
+html.dark .bg-sky-50\/50 {
+  background-color: rgba(30, 58, 138, 0.25) !important;
+}
+
+html.dark .bg-emerald-50,
+html.dark .bg-emerald-50\/30,
+html.dark .bg-emerald-50\/50,
+html.dark .bg-emerald-50\/60,
+html.dark .bg-emerald-50\/70,
+html.dark .bg-emerald-100 {
+  background-color: rgba(6, 78, 59, 0.32) !important;
+}
+
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/50,
+html.dark .bg-amber-50\/60,
+html.dark .bg-amber-50\/70,
+html.dark .bg-amber-100,
+html.dark .bg-yellow-50,
+html.dark .bg-\[\#FFF1EB\] {
+  background-color: rgba(120, 53, 15, 0.3) !important;
+}
+
+html.dark .bg-purple-50,
+html.dark .bg-purple-50\/50,
+html.dark .bg-purple-100,
+html.dark .bg-rose-50 {
+  background-color: rgba(88, 28, 135, 0.28) !important;
+}
+
+html.dark .bg-blue-100 {
+  background-color: rgba(30, 64, 175, 0.35) !important;
+}
+
+html.dark .from-emerald-50,
+html.dark .from-purple-50 {
+  --tw-gradient-from: rgba(30, 41, 59, 0.9) !important;
+}
+
+html.dark .to-sky-50,
+html.dark .to-blue-50,
+html.dark .to-amber-50\/60 {
+  --tw-gradient-to: rgba(15, 23, 42, 0.95) !important;
+}
+
+html.dark .border-blue-100,
+html.dark .border-blue-200,
+html.dark .border-sky-200 {
+  border-color: rgba(59, 130, 246, 0.35) !important;
+}
+
+html.dark .border-emerald-200,
+html.dark .border-emerald-300 {
+  border-color: rgba(16, 185, 129, 0.35) !important;
+}
+
+html.dark .border-amber-100,
+html.dark .border-amber-200,
+html.dark .border-amber-300 {
+  border-color: rgba(245, 158, 11, 0.35) !important;
+}
+
+html.dark .border-purple-200,
+html.dark .border-rose-200 {
+  border-color: rgba(168, 85, 247, 0.35) !important;
+}
+
+html.dark .text-emerald-700,
+html.dark .text-emerald-800,
+html.dark .text-emerald-900 {
+  color: #6ee7b7 !important;
+}
+
+html.dark .text-amber-700,
+html.dark .text-amber-800,
+html.dark .text-amber-900,
+html.dark .text-amber-950,
+html.dark .text-yellow-900 {
+  color: #fcd34d !important;
+}
+
+html.dark .text-purple-700,
+html.dark .text-purple-800,
+html.dark .text-purple-900 {
+  color: #d8b4fe !important;
+}
+
+html.dark .text-blue-900 {
+  color: #93c5fd !important;
+}
+
+html.dark .text-rose-700 {
+  color: #fda4af !important;
+}
+
+/* Marquee Ticker */
+@keyframes pulseTicker {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: pulseTicker 34s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f3f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5ccd3;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa3ad;
+}

@@ -1,0 +1,456 @@
+export const LANGUAGES = [
+  { code: 'en', label: 'English', short: 'EN' },
+  { code: 'mr', label: 'मराठी', short: 'मराठी' },
+  { code: 'hi', label: 'हिंदी', short: 'हिंदी' },
+];
+
+export const UI_STRINGS = {
+  en: {
+    brandSub: "PCET's NMIET • Talegaon, Pune",
+    parentGuideBadge: 'Parent Guide',
+    searchPlaceholder: 'Search hostel fees, cutoffs, placements, reviews...',
+    nav3D: '3D Campus',
+    navTimeMachine: 'Time-Machine',
+    navTruth: 'Truth Layer',
+    navCommand: 'Command',
+    navEligibility: 'Eligibility',
+    navCompare: 'Compare',
+    navFeeCalc: 'Fee Calc',
+    navDossier: 'Dossier',
+    navAskReview: 'Ask / Review',
+    heroTitle: 'NMIET Talegaon, Pune — Official Campus Photos, FRA Fees & Honest Student Reviews',
+    heroSubtitle:
+      'Explore authentic photos of NMIET Boys & Girls Hostels, Main Academic Block, Labs, Library & Sports Complex from nmiet.edu.in, interactive 3D campus models, and unfiltered parent–student Q&A.',
+    heroBtn3D: 'Launch 3D Campus & Hostel Tour',
+    heroBtnTimeMachine: '4-Yr Parent Time-Machine',
+    heroBtnTruth: 'Truth Layer & Cost Detector',
+    heroBtnCommand: 'Parent Command Center',
+    heroBtnHostel: 'Inspect Hostel Photos & Fees',
+    heroBtnEligibility: 'Check Cutoff & Waiver',
+    heroBtnCompare: 'Compare Hostels',
+    heroBtnCalc: '4-Year Cost Tool',
+    feedTopVoted: 'Top Voted',
+    feedHighestHonesty: 'Highest Honesty',
+    feedMostDiscussed: 'Most Discussed',
+    artifactsCount: 'Artifacts',
+    showingSavedOnly: 'Showing Saved Only',
+    noMatchTitle: 'No matching artifacts found',
+    noMatchDesc: 'Try clearing your search query or switching off the Saved filter.',
+    resetFilters: 'Reset Filters',
+    admissionFeeds: 'Admission Feeds',
+    allCampusArtifacts: 'All NMIET Artifacts',
+    artifactChannels: 'Artifact Channels',
+    liveChat: 'Live Chat',
+    decisionSuite: 'Parent Decision Suite',
+    launch3DExplorer: '3D Campus & Hostel Tour',
+    cutoffCheckBtn: 'CAP Cutoff & Waiver Check',
+    compareHostelsBtn: 'Compare Hostel Options',
+    dossierBackupBtn: 'Dossier, Notes & Backup',
+    launchCostToolBtn: 'Launch 4-Year Cost Tool',
+    verifiedPhotosInside: 'Verified NMIET Photos & Fee Table Inside',
+    honestySuffix: '/5 Honesty',
+    topHonestReview: 'Top Honest Review',
+    openFullArtifact: 'Open Photos, Fee Table & Reviews',
+    reviewsChat: 'Reviews & Chat',
+    save: 'Save',
+    saved: 'Saved',
+    backToAll: 'All Artifacts',
+    reviewsCountLabel: 'Reviews',
+    costToolShort: '4-Year Cost Tool',
+    officialSpecLabel: 'Official College Specification',
+    realityCheckLabel: 'Honest Student Reality Check',
+    compareRoomsBtn: 'Compare Rooms',
+    copyFeesBtn: 'Copy Fees',
+    fourYearTotalArrow: '4-Year Total →',
+    transparencyNote: 'Transparency Note:',
+    privateNotesTitle: 'My Private Parent Notes for',
+    autoSavedDossier: 'Auto-saved to Parent Dossier',
+    privateNotePlaceholder: 'Write private reminders or questions to ask on CAP reporting day...',
+    reviewsHeader: 'Student Honest Reviews & Parent Live Chat',
+    reviewsSubheader: 'Candid, unedited student reviews + nested parent Q&A specifically for',
+    composerPrompt: 'Ask a Parent Question or Post an Honest Student Review',
+    parentQuestionBtn: 'Parent Question',
+    studentReviewBtn: 'Student Review',
+    postQuestionBtn: 'Post Question to Thread',
+    publishReviewBtn: 'Publish Honest Review',
+    sortLabel: 'Sort:',
+    sortTop: 'Top Upvoted',
+    sortNewest: 'Newest',
+    sortCritical: 'Most Critical First',
+    allVoices: 'All Voices',
+    studentsOnly: 'Students Only',
+    parentsOnly: 'Parents Only',
+    searchReviewsPlaceholder: 'Search inside reviews...',
+    replyBtn: 'Reply / Follow-up',
+    helpfulBtn: 'Helpful',
+    readinessTitle: 'Parent Readiness Checklist',
+    trendingTitle: 'Top Honest Student Takes',
+    admissionsDesk: 'Admissions Desk',
+    antiRagging: 'Anti-Ragging 24/7',
+    roiWidgetTitle: 'NMIET Fee Payback & ROI Estimator',
+    roiWidgetSub: 'See how fast an NMIET placement recovers your total 4-year college cost',
+    open3DInteractive: 'Open Interactive 3D Model',
+    checklistItems: [
+      'Compare NMIET Old (₹1.14L) vs New Hostel (₹1.26L)',
+      'Check FRA Fee Category (OPEN / OBC / Girls EBC Waiver)',
+      'Verify MHT-CET Cutoff & PCET Joint Placement Stats',
+      'Keep Income Certificate & Non-Creamy Layer Ready',
+      'Carry Original Marksheets + LC/TC for DTE 6310 CAP',
+    ],
+  },
+  mr: {
+    brandSub: 'PCET NMIET • तळेगाव दाभाडे, पुणे',
+    parentGuideBadge: 'पालक मार्गदर्शक',
+    searchPlaceholder: 'वसतिगृह शुल्क, कटऑफ, प्लेसमेंट, विद्यार्थी रिव्ह्यू शोधा...',
+    nav3D: '3D कॅम्पस',
+    navTimeMachine: 'टाइम-मशीन',
+    navTruth: 'ट्रुथ लेयर',
+    navCommand: 'कमांड सेंटर',
+    navEligibility: 'पात्रता',
+    navCompare: 'तुलना',
+    navFeeCalc: 'शुल्क गणित',
+    navDossier: 'डॉसियर',
+    navAskReview: 'प्रश्न / मत',
+    heroTitle: 'NMIET तळेगाव, पुणे — अधिकृत कॅम्पस फोटो, FRA शुल्क आणि प्रामाणिक विद्यार्थी रिव्ह्यू',
+    heroSubtitle:
+      'nmiet.edu.in वरील मूळ मुले व मुलींचे वसतिगृह, मुख्य शैक्षणिक इमारत, संगणक प्रयोगशाळा, ग्रंथालय व क्रीडांगणाचे फोटो, इंटरअ‍ॅक्टिव्ह 3D मॉडेल आणि पालक-विद्यार्थी प्रश्नोत्तरे पहा.',
+    heroBtn3D: '3D कॅम्पस आणि हॉस्टेल टूर पहा',
+    heroBtnTimeMachine: '४-वर्ष टाइम-मशीन',
+    heroBtnTruth: 'ट्रुथ लेयर व छुपे शुल्क शोधक',
+    heroBtnCommand: 'पालक कमांड सेंटर',
+    heroBtnHostel: 'वसतिगृह फोटो व शुल्क पहा',
+    heroBtnEligibility: 'कटऑफ व शिष्यवृत्ती तपासा',
+    heroBtnCompare: 'वसतिगृह तुलना करा',
+    heroBtnCalc: '४ वर्षांचे शुल्क काढा',
+    feedTopVoted: 'सर्वाधिक पसंती',
+    feedHighestHonesty: 'सर्वाधिक प्रामाणिक',
+    feedMostDiscussed: 'सर्वाधिक चर्चा',
+    artifactsCount: 'विभाग',
+    showingSavedOnly: 'फक्त सेव्ह केलेले',
+    noMatchTitle: 'जुळणारा विभाग सापडला नाही',
+    noMatchDesc: 'शोध रिकामा करा किंवा सेव्ह फिल्टर बंद करा.',
+    resetFilters: 'फिल्टर रीसेट करा',
+    admissionFeeds: 'प्रवेश फीड',
+    allCampusArtifacts: 'सर्व NMIET विभाग',
+    artifactChannels: 'विभाग चॅनेल्स',
+    liveChat: 'लाइव्ह चॅट',
+    decisionSuite: 'पालक निर्णय साधने',
+    launch3DExplorer: '3D कॅम्पस व रूम मॉडेल',
+    cutoffCheckBtn: 'CAP कटऑफ व सवलत तपासणी',
+    compareHostelsBtn: 'वसतिगृह पर्यायांची तुलना',
+    dossierBackupBtn: 'नोंदी, डॉसियर आणि बॅकअप',
+    launchCostToolBtn: '४ वर्षांचे शुल्क कॅल्क्युलेटर',
+    verifiedPhotosInside: 'अधिकृत NMIET फोटो व शुल्क तक्ता उपलब्ध',
+    honestySuffix: '/5 प्रामाणिकपणा',
+    topHonestReview: 'शीर्ष प्रामाणिक अनुभव',
+    openFullArtifact: 'फोटो, शुल्क तक्ता व चर्चा उघडा',
+    reviewsChat: 'रिव्ह्यू व चर्चा',
+    save: 'सेव्ह करा',
+    saved: 'सेव्ह केले',
+    backToAll: 'सर्व विभाग',
+    reviewsCountLabel: 'चर्चा',
+    costToolShort: '४-वर्ष खर्च',
+    officialSpecLabel: 'अधिकृत महाविद्यालय माहिती',
+    realityCheckLabel: 'विद्यार्थ्यांचा प्रामाणिक अनुभव',
+    compareRoomsBtn: 'रूम्सची तुलना',
+    copyFeesBtn: 'शुल्क कॉपी करा',
+    fourYearTotalArrow: '४ वर्षांचा एकूण खर्च →',
+    transparencyNote: 'पारदर्शक टीप:',
+    privateNotesTitle: 'माझ्या वैयक्तिक पालक नोंदी —',
+    autoSavedDossier: 'डॉसियरमध्ये आपोआप सेव्ह',
+    privateNotePlaceholder: 'CAP रिपोर्टिंगच्या दिवशी विचारण्यासाठी प्रश्न किंवा नोंदी लिहा...',
+    reviewsHeader: 'विद्यार्थ्यांचे प्रामाणिक रिव्ह्यू आणि पालक लाइव्ह चॅट',
+    reviewsSubheader: 'अनावृत्त विद्यार्थी अनुभव आणि पालकांचे प्रश्न —',
+    composerPrompt: 'पालक म्हणून प्रश्न विचारा किंवा विद्यार्थी म्हणून प्रामाणिक मत नोंदवा',
+    parentQuestionBtn: 'पालकांचा प्रश्न',
+    studentReviewBtn: 'विद्यार्थी रिव्ह्यू',
+    postQuestionBtn: 'प्रश्न पोस्ट करा',
+    publishReviewBtn: 'रिव्ह्यू प्रकाशित करा',
+    sortLabel: 'क्रमवारी:',
+    sortTop: 'सर्वाधिक अपवोट',
+    sortNewest: 'नवीनतम',
+    sortCritical: 'टीकात्मक प्रथम',
+    allVoices: 'सर्व मते',
+    studentsOnly: 'फक्त विद्यार्थी',
+    parentsOnly: 'फक्त पालक',
+    searchReviewsPlaceholder: 'रिव्ह्यूमध्ये शोधा...',
+    replyBtn: 'उत्तर द्या / फॉलो-अप',
+    helpfulBtn: 'उपयुक्त',
+    readinessTitle: 'पालक प्रवेश तयारी सूची',
+    trendingTitle: 'लोकप्रिय विद्यार्थी मते',
+    admissionsDesk: 'प्रवेश कक्ष',
+    antiRagging: 'अँटी-रॅगिंग २४x७',
+    roiWidgetTitle: 'NMIET शुल्क परतावा (ROI) अंदाज',
+    roiWidgetSub: 'नोकरी मिळाल्यावर ४ वर्षांचे शुल्क किती महिन्यांत वसूल होते ते पहा',
+    open3DInteractive: 'इंटरअ‍ॅक्टिव्ह 3D मॉडेल उघडा',
+    checklistItems: [
+      'जुने (₹१.१४L) विरुद्ध नवीन वसतिगृह (₹१.२६L) तुलना करा',
+      'FRA प्रवर्ग शुल्क तपासा (OPEN / OBC / मुली EBC सवलत)',
+      'MHT-CET कटऑफ व PCET संयुक्त प्लेसमेंट आकडे तपासा',
+      'उत्पन्नाचा दाखला व नॉन-क्रिमी लेयर तयार ठेवा',
+      'DTE 6310 CAP साठी मूळ गुणपत्रिका व LC/TC सोबत ठेवा',
+    ],
+  },
+  hi: {
+    brandSub: 'PCET NMIET • तलेगांव दाभाड़े, पुणे',
+    parentGuideBadge: 'अभिभावक गाइड',
+    searchPlaceholder: 'हॉस्टल फीस, कटऑफ, प्लेसमेंट, छात्र समीक्षा खोजें...',
+    nav3D: '3D कैंपस',
+    navTimeMachine: 'टाइम-मशीन',
+    navTruth: 'ट्रुथ लेयर',
+    navCommand: 'कमांड सेंटर',
+    navEligibility: 'पात्रता',
+    navCompare: 'तुलना',
+    navFeeCalc: 'फीस कैल्क',
+    navDossier: 'डॉसियर',
+    navAskReview: 'सवाल / राय',
+    heroTitle: 'NMIET तलेगांव, पुणे — असली कैंपस फ़ोटो, FRA फीस और ईमानदार छात्र समीक्षाएँ',
+    heroSubtitle:
+      'nmiet.edu.in से लिए गए लड़कों व लड़कियों के हॉस्टल, मुख्य अकादमिक भवन, लैब्स, लाइब्रेरी और खेल मैदान की असली तस्वीरें, इंटरैक्टिव 3D मॉडल और अभिभावक–छात्र संवाद देखें।',
+    heroBtn3D: '3D कैंपस और हॉस्टल टूर देखें',
+    heroBtnTimeMachine: '4-वर्षीय टाइम-मशीन',
+    heroBtnTruth: 'ट्रुथ लेयर व छिपी फीस डिटेक्टर',
+    heroBtnCommand: 'अभिभावक कमांड सेंटर',
+    heroBtnHostel: 'हॉस्टल फ़ोटो और फीस देखें',
+    heroBtnEligibility: 'कटऑफ और छूट जांचें',
+    heroBtnCompare: 'हॉस्टल तुलना करें',
+    heroBtnCalc: '4 साल का खर्च निकालें',
+    feedTopVoted: 'शीर्ष वोटेड',
+    feedHighestHonesty: 'सबसे ईमानदार',
+    feedMostDiscussed: 'सर्वाधिक चर्चित',
+    artifactsCount: 'विभाग',
+    showingSavedOnly: 'केवल सेव किए गए',
+    noMatchTitle: 'कोई परिणाम नहीं मिला',
+    noMatchDesc: 'खोज साफ़ करें या सेव फ़िल्टर बंद करें।',
+    resetFilters: 'फ़िल्टर रीसेट करें',
+    admissionFeeds: 'प्रवेश फ़ीड',
+    allCampusArtifacts: 'सभी NMIET विभाग',
+    artifactChannels: 'विभाग चैनल्स',
+    liveChat: 'लाइव चैट',
+    decisionSuite: 'अभिभावक निर्णय टूल्स',
+    launch3DExplorer: '3D कैंपस और रूम मॉडल',
+    cutoffCheckBtn: 'CAP कटऑफ और छूट जांच',
+    compareHostelsBtn: 'हॉस्टल विकल्पों की तुलना',
+    dossierBackupBtn: 'नोट्स, डॉसियर और बैकअप',
+    launchCostToolBtn: '4-वर्षीय शुल्क कैलकुलेटर',
+    verifiedPhotosInside: 'अधिकृत NMIET फ़ोटो और फीस तालिका अंदर',
+    honestySuffix: '/5 ईमानदारी',
+    topHonestReview: 'शीर्ष ईमानदार समीक्षा',
+    openFullArtifact: 'फ़ोटो, फीस और समीक्षा खोलें',
+    reviewsChat: 'समीक्षा और चैट',
+    save: 'सेव करें',
+    saved: 'सेव्ड',
+    backToAll: 'सभी विभाग',
+    reviewsCountLabel: 'समीक्षाएँ',
+    costToolShort: '4-वर्ष खर्च',
+    officialSpecLabel: 'आधिकारिक कॉलेज विवरण',
+    realityCheckLabel: 'छात्रों की ज़मीनी हकीकत',
+    compareRoomsBtn: 'कमरों की तुलना',
+    copyFeesBtn: 'फीस कॉपी करें',
+    fourYearTotalArrow: '4 साल की कुल लागत →',
+    transparencyNote: 'पारदर्शी नोट:',
+    privateNotesTitle: 'मेरे निजी अभिभावक नोट्स —',
+    autoSavedDossier: 'डॉसियर में स्वतः सहेजा गया',
+    privateNotePlaceholder: 'CAP रिपोर्टिंग के दिन पूछने के लिए सवाल या नोट्स लिखें...',
+    reviewsHeader: 'छात्रों की ईमानदार समीक्षाएँ और लाइव चैट',
+    reviewsSubheader: 'बिना फ़िल्टर किए छात्र अनुभव और अभिभावक प्रश्नोत्तर —',
+    composerPrompt: 'अभिभावक प्रश्न पूछें या छात्र के रूप में ईमानदार समीक्षा लिखें',
+    parentQuestionBtn: 'अभिभावक प्रश्न',
+    studentReviewBtn: 'छात्र समीक्षा',
+    postQuestionBtn: 'प्रश्न पोस्ट करें',
+    publishReviewBtn: 'समीक्षा प्रकाशित करें',
+    sortLabel: 'क्रम:',
+    sortTop: 'शीर्ष अपवोट',
+    sortNewest: 'नवीनतम',
+    sortCritical: 'सख्त राय पहले',
+    allVoices: 'सभी आवाज़ें',
+    studentsOnly: 'केवल छात्र',
+    parentsOnly: 'केवल अभिभावक',
+    searchReviewsPlaceholder: 'समीक्षाओं में खोजें...',
+    replyBtn: 'उत्तर दें / फॉलो-अप',
+    helpfulBtn: 'मददगार',
+    readinessTitle: 'अभिभावक तैयारी चेकलिस्ट',
+    trendingTitle: 'चर्चित छात्र अनुभव',
+    admissionsDesk: 'प्रवेश डेस्क',
+    antiRagging: 'एंटी-रैगिंग 24x7',
+    roiWidgetTitle: 'NMIET शुल्क पेबैक (ROI) अनुमान',
+    roiWidgetSub: 'देखें कि NMIET प्लेसमेंट से 4 साल की कुल फीस कितने महीनों में वापस आती है',
+    open3DInteractive: 'इंटरैक्टिव 3D मॉडल खोलें',
+    checklistItems: [
+      'पुराने (₹1.14L) बनाम नए हॉस्टल (₹1.26L) की तुलना करें',
+      'FRA श्रेणी शुल्क जांचें (OPEN / OBC / छात्रा EBC छूट)',
+      'MHT-CET कटऑफ और PCET संयुक्त प्लेसमेंट देखें',
+      'आय प्रमाणपत्र और नॉन-क्रीमी लेयर तैयार रखें',
+      'DTE 6310 CAP के लिए मूल अंकसूची और LC/TC साथ लाएँ',
+    ],
+  },
+};
+
+export const ARTIFACT_LOCALIZED = {
+  mr: {
+    'hostel-management': {
+      category: 'वसतिगृह व निवास',
+      title: 'NMIET वसतिगृह व मेस व्यवस्थापन: मुले/मुली इमारती, रूम फोटो आणि वार्षिक शुल्क',
+      subtitle:
+        'तळेगाव दाभाडे येथील NMIET बॉइज हॉस्टेल, गर्ल्स हॉस्टेल, NMVPM गेट, ३-शेअरिंग रूम्स व मेसचे मूळ फोटो आणि अधिकृत वार्षिक शुल्क तक्ता.',
+      official:
+        'NMVPM समर्थ विद्या संकुलमध्ये मुले व मुलींसाठी स्वतंत्र वसतिगृह, ३-शेअरिंग रूम्स, बेड, स्टडी टेबल, Wi-Fi, गरम पाणी, CCTV आणि अनिवार्य मेस (३ वेळा जेवण).',
+      studentConsensus:
+        'संपूर्ण शैक्षणिक वर्षासाठी प्रवेश अनिवार्य आहे. नवीन हॉस्टेल (₹७१k) च्या रूम्स जुन्यापेक्षा (₹५९k) अधिक ताज्या आहेत; तळेगावचे हवामान थंड असल्याने पंखे पुरेसे ठरतात.',
+    },
+    'academic-training': {
+      category: 'शैक्षणिक व लॅब्स',
+      title: 'NMIET शैक्षणिक इमारती, संगणक प्रयोगशाळा, स्मार्ट क्लासरूम्स व मध्यवर्ती ग्रंथालय',
+      subtitle:
+        'मुख्य शैक्षणिक इमारत, PL-I लॅब ३२१, प्रोजेक्ट लॅब ३२५, स्मार्ट क्लासरूम ३१७ व ग्रंथालयाचे मूळ फोटो आणि अधिकृत FRA शिक्षण शुल्क.',
+      official:
+        'SPPU संलग्न स्वायत्त अभ्यासक्रम, NAAC B++ (२.७६), NBA मानांकित शाखा, वातानुकूलित संगणक लॅब्स, स्मार्ट बोर्ड वर्ग आणि डिजिटल ग्रंथालय.',
+      studentConsensus:
+        'PCET व्यवस्थापनामुळे अभ्यासक्रम आणि लॅब सुविधा २०२५–२६ मध्ये अधिक अद्ययावत झाल्या आहेत. ७५% उपस्थिती आणि कॉलेज युनिफॉर्मची कडक अंमलबजावणी होते.',
+    },
+    'training-placement': {
+      category: 'प्लेसमेंट व करिअर',
+      title: 'NMIET प्रशिक्षण व प्लेसमेंट कक्ष: अधिकृत शाखा निहाय आकडेवारी आणि PCET संयुक्त ड्राईव्ह',
+      subtitle:
+        'nmiet.edu.in वरील २०२२–२५ अधिकृत प्लेसमेंट चार्ट, PCET प्रशिक्षण फोटो, सरासरी पॅकेज आणि माजी विद्यार्थ्यांचे अनुभव.',
+      official:
+        'PCET + नूतन संयुक्त प्लेसमेंट सेलद्वारे अॅप्टिट्यूड व तांत्रिक प्रशिक्षण; Amazon, TCS, Infosys, Capgemini, Accenture, Wipro, HSBC, Samsung R&D व KPIT सारख्या कंपन्या.',
+      studentConsensus:
+        'सरासरी पॅकेज ₹४.५–₹५.५ LPA आहे—कमी शुल्काच्या तुलनेत उत्तम ROI! चांगल्या कोडिंगसह PCET केंद्रीय ड्राईव्हमधून ₹८–१५+ LPA संधी मिळतात.',
+    },
+    'scholarships-fees': {
+      category: 'शुल्क व शिष्यवृत्ती',
+      title: 'NMIET प्रवर्ग निहाय FRA शुल्क, MahaDBT शिष्यवृत्ती आणि मुलींसाठी मोफत शिक्षण योजना',
+      subtitle:
+        'OPEN, OBC/EBC/EWS, मुलींसाठी १००% शिक्षण शुल्क माफी, TFWS व SC/ST/VJNT साठी अधिकृत FRA शुल्क तक्ता.',
+      official:
+        'महाराष्ट्र FRA प्रमाणित शुल्क. पात्र मुली (OBC/EWS/SEBC/EBC) आणि TFWS/SC/ST/VJNT विद्यार्थ्यांना ₹० शिक्षण शुल्क (फक्त ₹१७,८७० विकास शुल्क).',
+      studentConsensus:
+        'CAP प्रवेशात कोणतीही देणगी नाही. उत्पन्नाचा दाखला, नॉन-क्रिमी लेयर व आधार-लिंक्ड बँक खाते जुलैमध्येच तयार ठेवा.',
+    },
+    'campus-safety-life': {
+      category: 'इमारती व सुरक्षा',
+      title: 'NMIET सर्व कॅम्पस इमारती, मध्यवर्ती प्रांगण, क्रीडांगण व जिमखाना',
+      subtitle:
+        'कॅम्पस प्रांगण, मुख्य इमारत, आउटडोअर बॅडमिंटन व क्रीडांगण, इनडोअर जिमखाना आणि रॅगिंग-मुक्त सुरक्षा व्यवस्था.',
+      official:
+        'विष्णुपुरी तळेगावमधील सुरक्षित समर्थ विद्या संकुल कॅम्पस, क्रीडांगणे, इनडोअर जिम, Wi-Fi व २४x७ अँटी-रॅगिंग पथक.',
+      studentConsensus:
+        'शहराच्या गोंगाटापासून दूर सुरक्षित व अभ्यासास अनुकूल वातावरण. Quad Torc मोटरस्पोर्ट्स व कोडिंग क्लब सक्रिय आहेत.',
+    },
+    'transport-city': {
+      category: 'प्रवास व तळेगाव',
+      title: 'NMIET बस सेवा, तळेगाव लोकल ट्रेन आणि पालकांसाठी निवासाची माहिती',
+      subtitle:
+        'पुणे, पिंपरी-चिंचवड (निगडी/आकुर्डी) ते तळेगाव प्रवास मार्ग, लोकल ट्रेन आणि रिपोर्टिंग दिवशी पालकांसाठी हॉटेल्स.',
+      official:
+        'NH-48 वडगाव फाट्याजवळ विष्णुपुरी येथे कॅम्पस; कॉलेज बस सुविधा आणि तळेगाव रेल्वे स्थानक फक्त ~३.५ किमी अंतरावर.',
+      studentConsensus:
+        'पुणे–लोणावळा लोकल ट्रेनने आकुर्डी/पिंपरीहून तळेगावला २५–३५ मिनिटांत अत्यंत स्वस्त प्रवास होतो.',
+    },
+    'admission-process': {
+      category: 'प्रवेश २०२६–२७',
+      title: 'NMIET प्रवेश मार्गदर्शक (DTE 6310): CAP फेऱ्या, ACAP आणि आवश्यक कागदपत्रे',
+      subtitle:
+        'प्रथम वर्ष (FE), थेट द्वितीय वर्ष (DSE), BCA/MCA/MBA प्रवेश प्रक्रिया, हेल्पलाईन क्रमांक आणि कागदपत्रांची यादी.',
+      official:
+        'महाराष्ट्र CET सेल CAP फेऱ्या व संस्थात्मक ACAP जागा (DTE कोड ६३१०). संपर्क: ०२११४-२३१६६६ / +९१ ९२७०२ ५२२७७.',
+      studentConsensus:
+        'CAP दस्तऐवज पडताळणी जलद व सहकार्यपूर्ण होते; सर्व प्रमाणपत्रांच्या ३ झेरॉक्स प्रत सोबत आणा.',
+    },
+  },
+  hi: {
+    'hostel-management': {
+      category: 'हॉस्टल और आवास',
+      title: 'NMIET हॉस्टल और मेस प्रबंधन: लड़के/लड़कियों की इमारतें, रूम फ़ोटो और वार्षिक फीस',
+      subtitle:
+        'तलेगांव दाभाड़े स्थित NMIET बॉयज़ हॉस्टल, गर्ल्स हॉस्टल, NMVPM गेट, 3-शेयरिंग कमरों और मेस की असली तस्वीरें व आधिकारिक शुल्क विवरण।',
+      official:
+        'NMVPM समर्थ विद्या संकुल में लड़के व लड़कियों के लिए अलग हॉस्टल, 3-शेयरिंग कमरे, बेड, स्टडी टेबल, Wi-Fi, गर्म पानी, CCTV और अनिवार्य मेस (3 समय भोजन)।',
+      studentConsensus:
+        'पूरे शैक्षणिक वर्ष के लिए प्रवेश अनिवार्य है। नए हॉस्टल (₹71k) के कमरे पुराने (₹59k) से अधिक आधुनिक हैं; तलेगांव का मौसम सुहावना रहता है।',
+    },
+    'academic-training': {
+      category: 'शिक्षा और लैब्स',
+      title: 'NMIET शैक्षणिक भवन, कंप्यूटर लैब्स, स्मार्ट क्लासरूम और केंद्रीय पुस्तकालय',
+      subtitle:
+        'मुख्य अकादमिक भवन, PL-I लैब 321, प्रोजेक्ट लैब 325, स्मार्ट क्लासरूम 317 और लाइब्रेरी की असली तस्वीरें व FRA ट्यूशन फीस।',
+      official:
+        'SPPU से संबद्ध स्वायत्त पाठ्यक्रम, NAAC B++ (2.76), NBA मान्यता प्राप्त शाखाएँ, AC कंप्यूटर लैब्स, स्मार्ट बोर्ड और डिजिटल लाइब्रेरी।',
+      studentConsensus:
+        'PCET प्रबंधन और स्वायत्त दर्जे से पाठ्यक्रम और लैब रखरखाव काफी बेहतर हुआ है। 75% उपस्थिति और यूनिफॉर्म का सख्ती से पालन होता है।',
+    },
+    'training-placement': {
+      category: 'प्लेसमेंट और करियर',
+      title: 'NMIET ट्रेनिंग एवं प्लेसमेंट सेल: आधिकारिक ब्रांच आँकड़े और PCET संयुक्त ड्राइव',
+      subtitle:
+        'nmiet.edu.in से 2022–25 प्लेसमेंट चार्ट, PCET प्रशिक्षण फ़ोटो, औसत पैकेज और वरिष्ठ छात्रों के ईमानदार अनुभव।',
+      official:
+        'PCET + नूतन संयुक्त प्लेसमेंट सेल द्वारा एप्टीट्यूड व तकनीकी प्रशिक्षण; Amazon, TCS, Infosys, Capgemini, Accenture, Wipro, HSBC, Samsung R&D और KPIT जैसी कंपनियाँ।',
+      studentConsensus:
+        'औसत पैकेज ₹4.5–₹5.5 LPA है—कम फीस की तुलना में शानदार ROI! अच्छी कोडिंग और 7.5+ CGPA से PCET सेंट्रल ड्राइव में ₹8–15+ LPA के अवसर मिलते हैं।',
+    },
+    'scholarships-fees': {
+      category: 'फीस और छात्रवृत्ति',
+      title: 'NMIET श्रेणी-वार FRA फीस, MahaDBT छात्रवृत्ति और छात्रा निःशुल्क शिक्षा योजना',
+      subtitle:
+        'OPEN, OBC/EBC/EWS, छात्राओं के लिए 100% ट्यूशन छूट, TFWS और SC/ST/VJNT हेतु आधिकारिक FRA शुल्क तालिका।',
+      official:
+        'महाराष्ट्र FRA द्वारा निर्धारित फीस। पात्र छात्राएँ (OBC/EWS/SEBC/EBC) और TFWS/SC/ST/VJNT छात्र ₹0 ट्यूशन फीस (केवल ₹17,870 विकास शुल्क) देते हैं।',
+      studentConsensus:
+        'CAP प्रवेश में कोई डोनेशन नहीं है। आय प्रमाणपत्र, नॉन-क्रीमी लेयर और आधार-लिंक्ड बैंक खाता जुलाई में ही तैयार रखें।',
+    },
+    'campus-safety-life': {
+      category: 'भवन और सुरक्षा',
+      title: 'NMIET सभी कैंपस भवन, केंद्रीय प्रांगण, खेल मैदान और जिमखाना',
+      subtitle:
+        'कैंपस प्रांगण, मुख्य भवन, आउटडोर बैडमिंटन व खेल मैदान, इनडोर जिमखाना और रैगिंग-मुक्त सुरक्षा व्यवस्था।',
+      official:
+        'विष्णुपुरी तलेगांव में सुरक्षित समर्थ विद्या संकुल कैंपस, खेल मैदान, जिमखाना, Wi-Fi और 24x7 एंटी-रैगिंग स्क्वाड।',
+      studentConsensus:
+        'शहर की भीड़भाड़ से दूर शांत व सुरक्षित शैक्षणिक माहौल। Quad Torc मोटरस्पोर्ट्स और कोडिंग क्लब काफी सक्रिय हैं।',
+    },
+    'transport-city': {
+      category: 'यातायात और शहर',
+      title: 'NMIET बस सेवा, तलेगांव लोकल ट्रेन और अभिभावक ठहराव गाइड',
+      subtitle:
+        'पुणे, पिंपरी-चिंचवड़ (निगडी/आकुर्डी) से तलेगांव आने-जाने के विकल्प, लोकल ट्रेन और रिपोर्टिंग डे होटल जानकारी।',
+      official:
+        'NH-48 वडगांव फाटा के पास विष्णुपुरी में कैंपस; कॉलेज बस सुविधा और तलेगांव रेलवे स्टेशन केवल ~3.5 किमी दूर।',
+      studentConsensus:
+        'पुणे–लोणावला लोकल ट्रेन से PCMC से तलेगांव 25–35 मिनट में बहुत कम खर्च में पहुँचा जा सकता है।',
+    },
+    'admission-process': {
+      category: 'प्रवेश 2026–27',
+      title: 'NMIET प्रवेश प्रक्रिया (DTE 6310): CAP राउंड, ACAP और दस्तावेज़ सूची',
+      subtitle:
+        'प्रथम वर्ष (FE), डायरेक्ट सेकंड ईयर (DSE), BCA/MCA/MBA प्रवेश मार्गदर्शन, हेल्पलाइन नंबर और आवश्यक दस्तावेज़।',
+      official:
+        'महाराष्ट्र CET सेल CAP राउंड और संस्थान-स्तरीय ACAP सीटें (DTE कोड 6310)। संपर्क: 02114-231666 / +91 92702 52277।',
+      studentConsensus:
+        'CAP दस्तावेज़ सत्यापन प्रक्रिया सुगम और तेज़ है; सभी मूल प्रमाणपत्रों के साथ 3 फ़ोटोकॉपी सेट अवश्य लाएँ।',
+    },
+  },
+};
+
+export function getT(lang = 'en') {
+  return UI_STRINGS[lang] || UI_STRINGS.en;
+}
+
+export function getLocalizedArtifact(artifact, lang = 'en') {
+  if (lang === 'en') return artifact;
+  const override = ARTIFACT_LOCALIZED[lang]?.[artifact.id];
+  if (!override) return artifact;
+  return {
+    ...artifact,
+    category: override.category || artifact.category,
+    title: override.title || artifact.title,
+    subtitle: override.subtitle || artifact.subtitle,
+    realityCheck: artifact.realityCheck
+      ? {
+          official: override.official || artifact.realityCheck.official,
+          studentConsensus: override.studentConsensus || artifact.realityCheck.studentConsensus,
+        }
+      : undefined,
+  };
+}
